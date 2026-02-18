@@ -1,0 +1,25 @@
+{
+  "name": "internal-wallet-service",
+  "version": "1.0.0",
+  "description": "A double-entry ledger wallet service for virtual currency management",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node src/scripts/migrate.js",
+    "seed": "node src/scripts/seed.js"
+  },
+  "keywords": [
+    "wallet",
+    "ledger",
+    "double-entry"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "pg": "^8.18.0",
+    "uuid": "^13.0.0"
+  }
+}
