@@ -2,6 +2,8 @@
 
 A high-integrity, double-entry ledger wallet service for managing virtual currencies (Gold Coins, Diamonds, Loyalty Points) in a gaming or loyalty-rewards platform. Built with **Node.js**, **Express**, and **PostgreSQL**.
 
+🚀 **Live Demo**: https://internal-wallet-service-d80n.onrender.com
+
 ## Table of Contents
 
 - [Quick Start](#quick-start)
